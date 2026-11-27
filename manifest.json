@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "SF6 Legend Tracker",
+    "description": "Show the number of Legend ranks for each character in SF6",
+    "version": "1.0",
+    "action": {
+        "default_title": "SF6 Legend Tracker"
+    },
+    "icons": {
+        "16":"images/logos/sf6_logo_2colors_16.png",
+        "32":"images/logos/sf6_logo_2colors_32.png",
+        "48":"images/logos/sf6_logo_2colors_48.png",
+        "128":"images/logos/sf6_logo_2colors_128.png"
+    },
+    "host_permissions": [
+        "https://www.streetfighter.com/*"
+    ],
+    "permissions": [
+        "windows"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    }
+}

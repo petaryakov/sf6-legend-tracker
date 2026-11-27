@@ -1,0 +1,298 @@
+#loadingAnimationGroup {
+    /* position: fixed; */
+    /* inset: 0; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* overflow: hidden; */
+    /* background: #15151d; */
+    width: fit-content;
+    /* border: 2px solid red; */
+    z-index: 9999;
+}
+
+#loadingContainer {
+    display: flex;
+    justify-content: center;
+    height: 200px;
+    /* border: 2px solid blue; */
+}
+
+#loadingContainer[hidden] {
+    display: none;
+}
+
+#buttonContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    height: 100px;
+    /* border: 2px solid rgb(0, 255, 0); */
+}
+
+#titleDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    /* border: 2px solid yellow; */
+}
+
+#legendLogo {
+    width: 300px;
+    height: auto;
+}
+
+#loadingAnimationGroup img {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+#legendChartContainer {
+    display: flex;
+    /* justify-content: center;
+    align-items: stretch;
+    height: 100px; */
+    /* border: 2px solid peru; */
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+}
+
+#legendChartContainer[hidden] {
+    display: none;
+}
+
+#chart {
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+}
+
+#chart svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.mainDiv {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    background:
+        linear-gradient(90deg,
+            #161D31,
+            #435085);
+}
+
+/* #errorContainer {
+    min-width: 300px;
+    max-width: 600px;
+    width: fit-content;
+    
+
+    margin: 10px auto;
+    padding: 10px 12px;
+
+    text-align: center;
+    overflow-wrap: anywhere;
+
+    font-size: 20px;
+    background-color: #f39999;
+    border: 1px solid #e53935;
+    border-radius: 5px;
+    color: #b71c1c;
+}
+
+#errorText {
+    margin: 0;
+} */
+
+#errorContainer {
+    display: flex;
+    justify-content: center;
+    /* border: 1px solid #b0e535; */
+    /* height: 200px; */
+}
+
+#errorContainer[hidden] {
+    display: none
+}
+
+#errorText {
+    min-width: 300px;
+    /* max-width: 600px; */
+    width: fit-content;
+
+
+    margin: 10px auto;
+    padding: 10px 12px;
+
+    text-align: center;
+    overflow-wrap: anywhere;
+
+    font-size: 20px;
+    background-color: #f39999;
+    border: 1px solid #e53935;
+    border-radius: 5px;
+    color: #b71c1c;
+}
+
+.search-button {
+    position: relative;
+    width: 250px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid #a7a7a7;
+    /* clip-path: polygon(
+    7% 0, 100% 0, 93% 100%, 0 100%
+  ); */
+
+    background:
+        linear-gradient(115deg,
+            transparent 0 13%,
+            #777777 15.5%,
+            #29272bb3 16.5% 83.5%,
+            #777777 84.5%,
+            transparent 87%),
+        linear-gradient(90deg,
+            #ff573d,
+            #b92e2d 19.5%,
+            #28262a 40%,
+            #28262a 60%,
+            #a94726 80.5%,
+            #ff963c);
+
+    color: #d0c8c5;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    text-shadow: 0 1px 2px #111;
+    cursor: pointer;
+    overflow: hidden;
+
+    box-shadow:
+        inset 0 1px 3px #ffffffff,
+        inset 0 -2px 3px #00000090,
+        0 1px 3px #00000070;
+}
+
+.search-button span {
+    position: relative;
+    z-index: 1;
+}
+
+.search-button:hover {
+    filter: brightness(1.2);
+}
+
+.search-button:active {
+    filter: brightness(0.85);
+}
+
+.search-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+
+/* Select drop down */
+
+.dropdown-container {
+    width: 250px;
+    position: relative;
+}
+
+.neon-select {
+    width: 100%;
+    height: 40px;
+    /* padding: 0 28px 0 10px; */
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-align: center;
+
+    background: linear-gradient(90deg,
+            #8428ad 0%,
+            #4c146e 50%,
+            #8428ad 100%);
+
+    border: 2px solid #f3a1ff;
+    border-radius: 3px;
+
+    box-shadow:
+        0 0 4px #ff69ff,
+        inset 0 0 5px rgba(255, 120, 255, 0.4);
+
+    cursor: pointer;
+    outline: none;
+}
+
+.neon-select:hover,
+.neon-select:focus {
+    border-color: #ffc4ff;
+    box-shadow:
+        0 0 7px #ff69ff,
+        inset 0 0 6px rgba(255, 120, 255, 0.5);
+}
+
+/* Dropdown options */
+.neon-select option {
+    color: #fff;
+    background: #351044;
+    font-size: 12px;
+}
+
+/* Total Legends Container */
+.totalLegendsContainer {
+    display: flex;
+    align-items: center;
+    width: 250px;
+    height: 40px;
+    box-sizing: border-box;
+
+    background: linear-gradient(to bottom, #ffffff, #dce5f0);
+    border: 1px solid #aab8c8;
+    border-radius: 5px;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.9),
+        0 1px 2px rgba(0, 0, 0, 0.15);
+
+    font: 11px Arial, sans-serif;
+    color: #263747;
+    overflow: hidden;
+}
+
+.totalLegendsContainer span {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+#totalLegendsLabel {
+    flex: 1;
+    font-size: 20px;
+    justify-content: center;
+    /* padding: 0 7px; */
+    border-right: 1px solid #b5c1cf;
+}
+
+#totalLegends {
+    justify-content: center;
+    width: 62px;
+    font-size: 20px;
+    background: linear-gradient(to bottom, #f5f8fc, #d4deeb);
+    color: #4b5663;
+    border-left: 1px solid #ffffff;
+}
